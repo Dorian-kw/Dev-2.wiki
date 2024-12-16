@@ -1,3 +1,7 @@
+## Code du projet
+[Code sur la partie parking](https://github.com/guignome54/devII-2024/blob/main/classes/Parking.py)
+
+[Code sur les emplacements](https://github.com/guignome54/devII-2024/blob/main/classes/Emplacement.py)
 ## 1. Parking.calculate_tarif(duration)
 Calcule le coût total pour une durée donnée.
 
