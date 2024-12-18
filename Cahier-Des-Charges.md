@@ -148,7 +148,7 @@ Le MVP du projet de gestion de parking permet de suivre l'occupation des places,
 
 * **Alertes de capacité** : Le système avertit lorsque le parking atteint 80% et 95% de sa capacité.
 
-* **Rapports **: Un rapport génère un aperçu des véhicules stationnés, des paiements et des méthodes de paiement utilisées.
+* Rapports : Un rapport génère un aperçu des véhicules stationnés, des paiements et des méthodes de paiement utilisées.
 
 **Interface et évolutions** :
 
