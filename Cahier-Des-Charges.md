@@ -116,3 +116,22 @@ Développement : 2 à 3 mois
 Tests et ajustements : 1 mois
 
 Maintenance initiale : 6 mois
+
+# Contraintes
+### Contraintes légales
+**Protection des données personnelles (RGPD)** : Respecter le RGPD en obtenant le consentement des utilisateurs et en sécurisant leurs données personnelles.
+
+**Paiements électroniques** : Respect des normes PCI-DSS pour sécuriser les informations bancaires et fournir des reçus.
+
+**Accessibilité** : Conformité aux normes d'accessibilité pour les personnes à mobilité réduite (PMR) et aux WCAG pour les applications web/mobile.
+
+**Conditions d’utilisation** : Rédiger des conditions générales pour les utilisateurs définissant leurs droits et obligations.
+
+### Contraintes techniques
+**Sécurité** : Utilisation de protocoles sécurisés (HTTPS), protection contre les attaques courantes et sauvegardes régulières des données.
+
+**Interopérabilité** : Le système doit être compatible avec les équipements existants (barrières, capteurs) et les API de paiement (Stripe, PayPal).
+
+**Scalabilité** : Le système doit supporter un nombre élevé d’utilisateurs et d’interactions sans perte de performance.
+
+**Maintenance** : Prévoir des mises à jour régulières et une documentation technique pour faciliter la maintenance.
