@@ -135,3 +135,21 @@ Maintenance initiale : 6 mois
 **Scalabilité** : Le système doit supporter un nombre élevé d’utilisateurs et d’interactions sans perte de performance.
 
 **Maintenance** : Prévoir des mises à jour régulières et une documentation technique pour faciliter la maintenance.
+
+# Minimum Viable Product
+Le MVP du projet de gestion de parking permet de suivre l'occupation des places, d'enregistrer les entrées et sorties des véhicules, et de gérer les paiements de manière automatisée.
+
+### Fonctionnalités principales :
+* **Suivi des emplacements** : Les emplacements sont gérés comme "disponibles" ou "occupés". Lors de l'entrée ou de la sortie d'un véhicule, l'état des emplacements est mis à jour.
+
+* **Entrée et sortie des véhicules** : Lors de l'entrée, un emplacement libre est assigné au véhicule, et son immatriculation est validée. Lors de la sortie, le temps de stationnement est utilisé pour calculer les frais.
+
+* **Calcul des frais** : Les frais sont calculés en fonction de la durée de stationnement, et le paiement est enregistré avec la méthode choisie.
+
+* **Alertes de capacité** : Le système avertit lorsque le parking atteint 80% et 95% de sa capacité.
+
+* **Rapports **: Un rapport génère un aperçu des véhicules stationnés, des paiements et des méthodes de paiement utilisées.
+
+**Interface et évolutions** :
+
+Le MVP utilise une interface simple en ligne de commande, avec une gestion claire et intuitive des véhicules et des paiements. Les fonctionnalités futures pourraient inclure la gestion des abonnements, la réservation en ligne, et une interface graphique plus avancée.
