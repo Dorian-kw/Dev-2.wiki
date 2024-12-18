@@ -13,79 +13,99 @@ L'objectif principal de ce projet est de simplifier la gestion quotidienne du pa
 # 3. Fonctionnalités
 ### Gestion des places
 Priorité : Très haute
+
 Objectif : Permettre une gestion en temps réel des places disponibles, et afficher l'état d'occupation des différents niveaux du parking.
-Visualisation en temps réel de l'occupation du parking et des différents étages
-Mise en évidence des places réservées et libres (couleurs différenciées : vert pour libre, rouge pour occupée, orange pour réservée)
-Alerte en cas de saturation de l'un des étages ou du parking (80% et 95% de remplissage)
+* Visualisation en temps réel de l'occupation du parking et des différents étages
+* Mise en évidence des places réservées et libres (couleurs différenciées : vert pour libre, rouge pour occupée, orange pour réservée)
+* Alerte en cas de saturation de l'un des étages ou du parking (80% et 95% de remplissage)
 
 ### Suivi des entrées et sorties
 Priorité : Très haute
+
 Objectif : Assurer un suivi précis des véhicules entrants et sortants afin de maintenir une gestion en temps réel de l’occupation du parking.
-Enregistrement manuel des entrées et sorties avec identification des véhicules par plaque d’immatriculation
-Mise à jour automatique de l’état des places et de la fréquentation du parking après chaque enregistrement
-Accès rapide à l’historique des entrées et sorties pour un suivi détaillé
+
+* Enregistrement manuel des entrées et sorties avec identification des véhicules par plaque d’immatriculation
+* Mise à jour automatique de l’état des places et de la fréquentation du parking après chaque enregistrement
+* Accès rapide à l’historique des entrées et sorties pour un suivi détaillé
 
 ### Gestion des paiements
 Priorité : Très haute
+
 Objectif : Calcul automatique des paiements en fonction du temps passé dans le parking et enregistrement des transactions.
-Calcul automatique du montant dû en fonction du temps de stationnement
-Saisie manuelle du paiement effectué (en espèces ou par carte)
-Affichage du montant à payer lors de la sortie d’un véhicule
-Génération d’un historique des paiements et possibilité d’exporter ces données en rapport financier
+
+* Calcul automatique du montant dû en fonction du temps de stationnement
+* Saisie manuelle du paiement effectué (en espèces ou par carte)
+* Affichage du montant à payer lors de la sortie d’un véhicule
+* Génération d’un historique des paiements et possibilité d’exporter ces données en rapport financier
 
 ### Alertes et notifications
 Priorité : Très haute
+
 Objectif : Informer les employés et le gérant des états critiques du parking (ex : parking presque plein, places réservées).
-Alertes visuelles en temps réel pour indiquer les niveaux de remplissage du parking et des étages
-Notifications de places réservées ou occupées pour éviter toute confusion
-Bannières ou notifications contextuelles lors de la saturation de l'espace de stationnement
+
+* Alertes visuelles en temps réel pour indiquer les niveaux de remplissage du parking et des étages
+* Notifications de places réservées ou occupées pour éviter toute confusion
+* Bannières ou notifications contextuelles lors de la saturation de l'espace de stationnement
 
 ### Historique des véhicules
 Priorité : Haute
+
 Objectif : Permettre une traçabilité complète des véhicules pour vérifier les paiements et résoudre des incidents.
-Accès à un historique détaillé des véhicules entrants/sortants, avec possibilité de recherche par plaque d’immatriculation
-Consultation de l’historique des paiements et des erreurs potentielles dans les transactions
+
+* Accès à un historique détaillé des véhicules entrants/sortants, avec possibilité de recherche par plaque d’immatriculation
+* Consultation de l’historique des paiements et des erreurs potentielles dans les transactions
 
 ### Rapport financier et de fréquentation
 Priorité : Haute
+
 Objectif : Fournir des rapports statistiques sur la fréquentation et les paiements pour améliorer la gestion et les décisions à long terme.
-Génération automatique de rapports financiers quotidiens/mensuels
-Suivi des périodes de forte ou basse fréquentation pour adapter les ressources du parking
+
+* Génération automatique de rapports financiers quotidiens/mensuels
+* Suivi des périodes de forte ou basse fréquentation pour adapter les ressources du parking
 
 ### Gestion des abonnés et réservations
 Priorité : Moyenne
+
 Objectif : Gérer les abonnés et leurs places réservées, avec des fonctionnalités automatiques pour les remises et réservations.
-Système de gestion des abonnés avec possibilité d’ajouter ou de supprimer des abonnés
-Réservation manuelle de places pour les abonnés avec indication sur l’interface
-Application automatique de remises pour les abonnés réguliers à la sortie (réduction de 20%)
+
+* Système de gestion des abonnés avec possibilité d’ajouter ou de supprimer des abonnés
+* Réservation manuelle de places pour les abonnés avec indication sur l’interface
+* Application automatique de remises pour les abonnés réguliers à la sortie (réduction de 20%)
 
 ### Ergonomie et Interface
 Priorité : Très haute
+
 Objectif : Développer une interface simple, intuitive et réactive, facile à utiliser pour des employés ayant des compétences bureautiques de base.
-Interface épurée avec des informations claires et facilement accessibles
-Système de couleurs et d'icônes pour une consultation rapide des données (places libres, occupées, réservées)
-Menu simple pour une gestion rapide des entrées, sorties, et paiements
-Conception adaptée à un écran standard de PC, sans animations complexes, pour une réactivité maximale
+
+* Interface épurée avec des informations claires et facilement accessibles
+* Système de couleurs et d'icônes pour une consultation rapide des données (places libres, occupées, réservées)
+* Menu simple pour une gestion rapide des entrées, sorties, et paiements
+* Conception adaptée à un écran standard de PC, sans animations complexes, pour une réactivité maximale
 
 ### Performances et fonctionnement hors ligne
 Priorité : Haute
+
 Objectif : Le logiciel doit être performant, stable, et ne nécessiter aucune connexion internet.
-Fonctionnement local sans besoin d’internet
-Optimisation des ressources pour assurer la fluidité de l’application sur des ordinateurs standards
-Sauvegarde automatique des données pour éviter toute perte en cas de panne
+
+* Fonctionnement local sans besoin d’internet
+* Optimisation des ressources pour assurer la fluidité de l’application sur des ordinateurs standards
+* Sauvegarde automatique des données pour éviter toute perte en cas de panne
 
 ### Sécurité des données
 Priorité : Haute
+
 Objectif : Assurer la confidentialité, l’intégrité et la disponibilité des données relatives aux véhicules, paiements, abonnés et rapports.
-Sécurisation des données sensibles avec possibilité de sauvegarde manuelle
-Respect des normes de confidentialité et conformité au RGPD pour les données des abonnés
-Mise en place d’un système de logs pour assurer la traçabilité des actions effectuées dans le système
+
+* Sécurisation des données sensibles avec possibilité de sauvegarde manuelle
+* Respect des normes de confidentialité et conformité au RGPD pour les données des abonnés
+* Mise en place d’un système de logs pour assurer la traçabilité des actions effectuées dans le système
 
 # 4. Exigences Non Fonctionnelles
-Ergonomie et formation : L’interface doit être simple et intuitive. La formation des employés devra être rapide (moins de 2 heures).
-Sécurité et protection des données : Le système doit offrir une sécurité renforcée pour éviter toute perte ou fuite de données sensibles.
-Maintenance : Le logiciel doit être facile à maintenir et à mettre à jour, sans nécessiter de compétences avancées en informatique.
-5. Budget
+* Ergonomie et formation : L’interface doit être simple et intuitive. La formation des employés devra être rapide (moins de 2 heures).
+* Sécurité et protection des données : Le système doit offrir une sécurité renforcée pour éviter toute perte ou fuite de données sensibles.
+* Maintenance : Le logiciel doit être facile à maintenir et à mettre à jour, sans nécessiter de compétences avancées en informatique.
+
+# 5. Budget
 Le budget est estimé à 19 000 €, couvrant le développement, les tests et la maintenance initiale.
 
 # 6. Planning
