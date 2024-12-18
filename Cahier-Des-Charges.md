@@ -4,13 +4,23 @@ Cahier des charges pour un Système de Gestion du Parking
 
 Demande de Mr. Stationneur - Le 17/10/23
 
-# 1. Présentation du Contexte du Projet
+# 1. Présentation du client
+M. Antoine Stationneur est le propriétaire d'un parking à plusieurs étages situé au cœur de la ville de Stationville. Depuis plusieurs années, il gère seul toutes les opérations, de la surveillance des places disponibles à la gestion des paiements, en passant par le suivi des entrées et sorties des véhicules. Suite à des problèmes logistiques, il commence à réaliser que son système pourrait être optimisé, et souhaiterait adopter une solution logicielle pour améliorer la gestion de son parking.
+
+
+# 2. Présentation du Contexte du Projet
 M. Antoine Stationneur est le gérant d’un parking à plusieurs étages situé à Stationville. Actuellement, il gère l’ensemble des opérations de son parking manuellement, incluant la surveillance des places disponibles, la gestion des paiements, et le suivi des entrées et sorties des véhicules. Cependant, la gestion manuelle présente des limites en termes de précision, de temps et d'efficacité. Dans cette optique, M. Stationneur souhaite déployer une solution logicielle pour automatiser et simplifier ces processus.
 
-# 2. Objectifs du Projet
+# 3. Objectifs du Projet
 L'objectif principal de ce projet est de simplifier la gestion quotidienne du parking tout en offrant au gérant un contrôle total sur les opérations via une interface intuitive et réactive. Le système doit non seulement simplifier les tâches administratives mais aussi assurer une gestion fluide de l'occupation, des paiements et des abonnés, tout en permettant un suivi détaillé des statistiques de fréquentation.
 
-# 3. Fonctionnalités
+# 4. Parties prenantes
+Client : M. Antoine Stationneur
+Prestataires : Kwizera Dorian - TRUONG Timothy - LADRIÈRE Guillaume (Groupe 2TL2-8)
+Utilisateurs : M. Stationneur (gérant) ainsi que ses employés.
+
+
+# 5. Fonctionnalités
 ### Gestion des places
 Priorité : Très haute
 
@@ -100,15 +110,15 @@ Objectif : Assurer la confidentialité, l’intégrité et la disponibilité des
 * Respect des normes de confidentialité et conformité au RGPD pour les données des abonnés
 * Mise en place d’un système de logs pour assurer la traçabilité des actions effectuées dans le système
 
-# 4. Exigences Non Fonctionnelles
+# 6. Exigences Non Fonctionnelles
 * Ergonomie et formation : L’interface doit être simple et intuitive. La formation des employés devra être rapide (moins de 2 heures).
 * Sécurité et protection des données : Le système doit offrir une sécurité renforcée pour éviter toute perte ou fuite de données sensibles.
 * Maintenance : Le logiciel doit être facile à maintenir et à mettre à jour, sans nécessiter de compétences avancées en informatique.
 
-# 5. Budget
+# 7. Budget
 Le budget est estimé à 19 000 €, couvrant le développement, les tests et la maintenance initiale.
 
-# 6. Planning
+# 8. Planning
 Conception : 1 mois
 
 Développement : 2 à 3 mois
@@ -117,7 +127,7 @@ Tests et ajustements : 1 mois
 
 Maintenance initiale : 6 mois
 
-# Contraintes
+# 9. Contraintes
 ### Contraintes légales
 **Protection des données personnelles (RGPD)** : Respecter le RGPD en obtenant le consentement des utilisateurs et en sécurisant leurs données personnelles.
 
@@ -136,7 +146,7 @@ Maintenance initiale : 6 mois
 
 **Maintenance** : Prévoir des mises à jour régulières et une documentation technique pour faciliter la maintenance.
 
-# Minimum Viable Product
+# 10. Minimum Viable Product
 Le MVP du projet de gestion de parking permet de suivre l'occupation des places, d'enregistrer les entrées et sorties des véhicules, et de gérer les paiements de manière automatisée.
 
 ### Fonctionnalités principales :
