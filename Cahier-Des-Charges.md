@@ -163,3 +163,6 @@ Le MVP du projet de gestion de parking permet de suivre l'occupation des places,
 **Interface et évolutions** :
 
 Le MVP utilise une interface simple en ligne de commande, avec une gestion claire et intuitive des véhicules et des paiements. Les fonctionnalités futures pourraient inclure la gestion des abonnements, la réservation en ligne, et une interface graphique plus avancée.
+
+# URL Conversation avec Client
+[https://chatgpt.com/share/6710f713-4284-8004-8a5e-c42bbdaa7a50](https://chatgpt.com/share/6710f713-4284-8004-8a5e-c42bbdaa7a50)
