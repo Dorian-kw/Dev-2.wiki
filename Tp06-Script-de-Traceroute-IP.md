@@ -49,8 +49,13 @@ Tous les résultats du traceroute peuvent être enregistrés dans un fichier (pa
 * Les temps de réponse pour chaque saut réseau.
 * Les messages en cas d’échec (par exemple, "Délai d'attente dépassé").
 
+# Utilisation de l’IA Générative
+Pour ce projet, j’ai utilisé ChatGPT pour m’aider à résoudre certains problèmes :
 
-
+* Il m’a aidé à concevoir une méthode privée dans la classe IPFile pour rendre une fonction de lecture inaccessible en dehors de la classe, tout en respectant les conventions Python.
+* J’ai appris à nettoyer les lignes d’un fichier pour enlever les caractères inutiles comme les sauts de ligne.
+* ChatGPT m’a montré comment utiliser la commande tracert avec Python, tout en affichant les résultats en temps réel et en réglant les soucis d’encodage spécifiques à Windows.
+* Gérer les spécificités des encodages Windows : notamment en suggérant l'utilisation de encoding="cp850" pour décoder correctement la sortie des commandes système.
 
 # Lien vers le Code
 [Liens vers le code ](https://github.com/Dorian-kw/Dev-2/blob/Tp06---Script-Traceroute-IP/main.py) 
