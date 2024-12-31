@@ -20,6 +20,7 @@ def generate_perfect_squares(start, limit):
 for square in generate_perfect_squares(1, 20):
     print(square)
 
+![image](https://github.com/user-attachments/assets/551dd48b-ec86-4720-b008-e71fb1e28ab0)
 # Les lambdas
 ## Qu'est-ce qu'une lambda?
 Une fonction lambda, est une fonction anonyme définie à l'aide du mot-clé 'lambda'. Contrairement aux fonctions déclarées avec def, les lambdas sont généralement utilisées pour des opérations simples et ponctuelles. Elles sont souvent employées lorsqu'une fonction temporaire est nécessaire, et leur syntaxe concise les rend idéales pour des expressions courtes.
@@ -28,7 +29,9 @@ Une fonction lambda, est une fonction anonyme définie à l'aide du mot-clé 'la
 La syntaxe de base d'une lambda est la suivante : lambda arguments : expression. Les lambdas peuvent prendre n'importe quel nombre d'arguments, mais l'expression doit être une seule. Elles sont souvent utilisées en conjonction avec des fonctions comme map(), filter(), et sorted() pour effectuer des opérations sur des collections de données de manière concise.
 
 Voici un exemple d'utilisation d'une lambda avec map() pour doubler chaque élément d'une liste :
-
 numbers = [1, 2, 3, 4, 5]
 doubled_numbers = list(map(lambda x: x * 2, numbers))
 print(doubled_numbers)
+
+![image](https://github.com/user-attachments/assets/cb12bd7f-a7c5-4993-b00a-fcf09229df91)
+
