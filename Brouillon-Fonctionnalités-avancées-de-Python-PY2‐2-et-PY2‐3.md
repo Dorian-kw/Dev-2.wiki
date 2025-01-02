@@ -12,6 +12,7 @@ Une approche plus sophistiquée dans l'utilisation des générateurs repose sur 
 
 Voici un exemple de code pour qui utilise yield pour créer des carrés parfait:
 
+
 `def generate_perfect_squares(start, limit):`
     `for x in range(start, limit):`
         `if int(x**0.5)**2 == x:`
@@ -29,6 +30,7 @@ Une fonction lambda, est une fonction anonyme définie à l'aide du mot-clé 'la
 La syntaxe de base d'une lambda est la suivante : lambda arguments : expression. Les lambdas peuvent prendre n'importe quel nombre d'arguments, mais l'expression doit être une seule. Elles sont souvent utilisées en conjonction avec des fonctions comme map(), filter(), et sorted() pour effectuer des opérations sur des collections de données de manière concise.
 
 Voici un exemple d'utilisation d'une lambda avec map() pour doubler chaque élément d'une liste :
+
 `numbers = [1, 2, 3, 4, 5]`
 `doubled_numbers = list(map(lambda x: x * 2, numbers))`
 `print(doubled_numbers)`
